@@ -1,0 +1,4 @@
+interface:
+  display_name: "two-alex-video"
+  short_description: "保留原声，用 GSAP 编排口播图文动效，由视频框架组织并导出成片"
+  default_prompt: "使用 $two-alex-video 按默认分阶段流程处理附件视频，字体和风格按本次要求。先复用已有产物、离线核对依赖，下载或安装前确认；保持六种预览、Demo确认与完整验收，减少重复读取和重做。"
