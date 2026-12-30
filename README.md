@@ -4,12 +4,17 @@
 
 [安装指南](references/installation.md) · [素材与依赖](references/resources.md) · [制作流程](references/speech-graphics.md) · [验收清单](references/content-quality.md)
 
-## 一句话安装
+<a id="一句话安装"></a>
 
-把下面这句话发给能读写本地文件、执行命令的 Codex。
+## 一句话安装或更新
+
+首次安装和更新都可以把下面这段话发给能读写本地文件、执行命令的 Codex。
 
 ```text
-请用 $skill-installer 从 https://github.com/lin714115303/two-alex-video 安装仓库根目录的 Skill，参数为 --repo lin714115303/two-alex-video --path . --name two-alex-video。若已安装请勿覆盖。安装后只检查环境，先不要下载模型或安装额外依赖。
+帮我安装或更新这个视频二创 Skill 到最新版本：
+https://github.com/lin714115303/two-alex-video
+
+未安装就完整安装，已安装就先备份再更新，已是最新版则跳过。保留个人配置和历史工程，完成后检查依赖及运行环境，确保能够正常使用。
 ```
 
 也可以[下载 ZIP](https://github.com/lin714115303/two-alex-video/archive/refs/heads/main.zip)，解压后将含有 `SKILL.md` 的整个文件夹改名为 `two-alex-video`，按[对应系统的说明](references/installation.md)放到技能目录。安装后开启新会话，输入 `$two-alex-video` 查看。
